@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>디지털 에코 클리너 (Digital Eco Cleaner) | 지우기 전에, 지구를 위해 한 번 더</title>
+  <meta
+    name="description"
+    content="SDGs 목표 13(기후변화 대응) 실천을 위한 디지털 탄소 발자국 계산기 및 1분 디지털 다이어트 대시보드"
+  />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-bg" aria-hidden="true">
+    <div class="bg-orb bg-orb-1"></div>
+    <div class="bg-orb bg-orb-2"></div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="디지털 에코 클리너 홈">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+            <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">디지털 에코 클리너</span>
+          <span class="brand-sub">Digital Eco Cleaner</span>
+        </span>
+      </a>
+
+      <nav class="header-nav" aria-label="주요 섹션 이동">
+        <a href="#calculator">탄소 계산기</a>
+        <a href="#dashboard">결과 대시보드</a>
+        <a href="#checklist">1분 디지털 다이어트</a>
+      </nav>
+
+      <div class="sdg-pill" title="UN 지속가능발전목표 13번: 기후변화 대응">
+        <span class="sdg-num">SDG 13</span>
+        <span class="sdg-label">기후변화 대응</span>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 1. 히어로 섹션 -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="sdg-badge-card" role="note" aria-label="SDGs 목표 13 기후변화 대응 배지">
+            <span class="sdg-icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M3.6 9h16.8" />
+                <path d="M3.6 15h16.8" />
+                <path d="M11.5 3a17 17 0 0 0 0 18" />
+                <path d="M12.5 3a17 17 0 0 1 0 18" />
+              </svg>
+            </span>
+            <div class="sdg-badge-text">
+              <span class="sdg-badge-tag">UN SDGs 목표 13 · CLIMATE ACTION</span>
+              <span class="sdg-badge-desc">기후변화 대응을 위한 작은 데이터 정리 실천</span>
+            </div>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="hero-brand-line">디지털 에코 클리너 <span class="en-paren">(Digital Eco Cleaner)</span></span>
+            <span class="hero-slogan">지우기 전에, 지구를 위해 한 번 더</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            보이지 않는 데이터 쓰레기, 오늘 얼마나 탄소를 배출했을까요?
+          </p>
+
+          <p class="hero-lead">
+            영상 스트리밍, 방치된 이메일, 중복 저장된 클라우드 파일까지—우리가 매일 만들어내는 보이지 않는 데이터도 데이터센터의 전력과 탄소를 소비합니다. 지금 나의 디지털 탄소 발자국을 측정하고 1분 실천으로 지구를 지켜보세요.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#calculator" class="btn btn-primary">
+              <span>내 탄소 발자국 계산하기</span>
+              <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                <path fill-rule="evenodd" d="M10 3a1 1 0 0 1 1 1v9.586l3.293-3.293a1 1 0 1 1 1.414 1.414l-5 5a1 1 0 0 1-1.414 0l-5-5a1 1 0 1 1 1.414-1.414L9 13.586V4a1 1 0 0 1 1-1Z" clip-rule="evenodd" />
+              </svg>
+            </a>
+            <a href="#checklist" class="btn btn-ghost">1분 디지털 다이어트 시작</a>
+          </div>
+        </div>
+
+        <aside class="hero-metrics-card" aria-label="디지털 탄소 환산 기준 요약">
+          <div class="card-eyebrow">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>실시간 탄소 환산 기준</span>
+          </div>
+          <ul class="metric-fact-list">
+            <li>
+              <span class="fact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="6 3 20 12 6 21 6 3" />
+                </svg>
+              </span>
+              <div class="fact-body">
+                <strong>영상 스트리밍 1시간</strong>
+                <span>약 <b>36g CO₂</b> 배출</span>
+              </div>
+            </li>
+            <li>
+              <span class="fact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="20" height="16" x="2" y="4" rx="2" />
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                </svg>
+              </span>
+              <div class="fact-body">
+                <strong>읽지 않은 이메일 1통</strong>
+                <span>약 <b>4g CO₂</b> 배출</span>
+              </div>
+            </li>
+            <li>
+              <span class="fact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z" />
+                </svg>
+              </span>
+              <div class="fact-body">
+                <strong>클라우드 저장 1GB</strong>
+                <span>연간 약 <b>200g CO₂</b> 배출</span>
+              </div>
+            </li>
+            <li>
+              <span class="fact-icon tree-fact" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m17 14 3 3.3a1 1 0 0 1-.7 1.7H4.7a1 1 0 0 1-.7-1.7L7 14h-.3a1 1 0 0 1-.7-1.7L9 9h-.2A1 1 0 0 1 8 7.3L12 3l4 4.3a1 1 0 0 1-.8 1.7H15l3 3.3a1 1 0 0 1-.7 1.7H17Z" />
+                  <path d="M12 19v3" />
+                </svg>
+              </span>
+              <div class="fact-body">
+                <strong>소나무 1그루의 흡수량</strong>
+                <span>연간 약 <b>6.6kg CO₂</b> 흡수</span>
+              </div>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2. 나의 디지털 탄소 발자국 계산기 & 3. 실시간 결과 대시보드 -->
+    <section id="calculator" class="workspace-section">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <span class="section-kicker">DIGITAL CARBON FOOTPRINT</span>
+            <h2>나의 디지털 탄소 발자국 계산기 &amp; 실시간 대시보드</h2>
+          </div>
+          <button type="button" id="resetBtn" class="btn-reset">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+              <path d="M3 3v5h5" />
+            </svg>
+            기본값으로 초기화
+          </button>
+        </div>
+
+        <div class="dashboard-split">
+          <!-- 입력 섹션 -->
+          <div class="card input-panel" aria-labelledby="calc-panel-title">
+            <div class="panel-header">
+              <h3 id="calc-panel-title">일상 디지털 사용량 입력</h3>
+              <p>슬라이더를 움직이거나 숫자를 직접 입력하면 결과가 즉시 반영됩니다.</p>
+            </div>
+
+            <div class="preset-row" aria-label="사용 패턴 빠른 예시">
+              <span class="preset-label">빠른 예시:</span>
+              <button type="button" class="preset-chip" data-preset="light">가벼운 사용자</button>
+              <button type="button" class="preset-chip active" data-preset="average">평균 직장인</button>
+              <button type="button" class="preset-chip" data-preset="heavy">헤비 유저</button>
+            </div>
+
+            <div class="control-stack">
+              <!-- ① 영상 스트리밍 -->
+              <div class="input-card">
+                <div class="input-card-top">
+                  <label for="streamingInput" class="input-label">
+                    <span class="num-badge">1</span>
+                    <span>
+                      <strong>하루 평균 영상 스트리밍 시청 시간</strong>
+                      <small>유튜브, OTT, 숏폼 등 하루 시청 시간 (시간/일)</small>
+                    </span>
+                  </label>
+                  <div class="number-unit-wrap">
+                    <input
+                      type="number"
+                      id="streamingInput"
+                      min="0"
+                      max="16"
+                      step="0.5"
+                      value="2.5"
+                      aria-label="하루 평균 영상 스트리밍 시청 시간 (시간)"
+                    />
+                    <span class="unit">시간</span>
+                  </div>
+                </div>
+                <input
+                  type="range"
+                  id="streamingSlider"
+                  class="eco-range"
+                  min="0"
+                  max="16"
+                  step="0.5"
+                  value="2.5"
+                  aria-label="하루 평균 영상 스트리밍 시청 시간 슬라이더"
+                />
+                <div class="input-card-foot">
+                  <span>0시간</span>
+                  <span class="live-subcalc" id="streamingSubcalc">연간 32.85 kg CO₂</span>
+                  <span>16시간</span>
+                </div>
+              </div>
+
+              <!-- ② 읽지 않은 이메일 -->
+              <div class="input-card">
+                <div class="input-card-top">
+                  <label for="emailInput" class="input-label">
+                    <span class="num-badge">2</span>
+                    <span>
+                      <strong>메일함에 방치된 읽지 않은 이메일 수</strong>
+                      <small>프로모션, 뉴스레터, 스팸 등 누적 메일 (통)</small>
+                    </span>
+                  </label>
+                  <div class="number-unit-wrap">
+                    <input
+                      type="number"
+                      id="emailInput"
+                      min="0"
+                      max="20000"
+                      step="50"
+                      value="1500"
+                      aria-label="메일함에 방치된 읽지 않은 이메일 수 (통)"
+                    />
+                    <span class="unit">통</span>
+                  </div>
+                </div>
+                <input
+                  type="range"
+                  id="emailSlider"
+                  class="eco-range"
+                  min="0"
+                  max="10000"
+                  step="50"
+                  value="1500"
+                  aria-label="메일함에 방치된 읽지 않은 이메일 수 슬라이더"
+                />
+                <div class="input-card-foot">
+                  <span>0통</span>
+                  <span class="live-subcalc" id="emailSubcalc">총 6.00 kg CO₂</span>
+                  <span>10,000통+</span>
+                </div>
+              </div>
+
+              <!-- ③ 클라우드 용량 -->
+              <div class="input-card">
+                <div class="input-card-top">
+                  <label for="cloudInput" class="input-label">
+                    <span class="num-badge">3</span>
+                    <span>
+                      <strong>클라우드에 저장된 불필요한 사진·파일 용량</strong>
+                      <small>중복 스크린샷, 오래된 백업·동영상 등 (GB)</small>
+                    </span>
+                  </label>
+                  <div class="number-unit-wrap">
+                    <input
+                      type="number"
+                      id="cloudInput"
+                      min="0"
+                      max="1000"
+                      step="1"
+                      value="25"
+                      aria-label="클라우드에 저장된 불필요한 사진 및 파일 용량 (GB)"
+                    />
+                    <span class="unit">GB</span>
+                  </div>
+                </div>
+                <input
+                  type="range"
+                  id="cloudSlider"
+                  class="eco-range"
+                  min="0"
+                  max="500"
+                  step="1"
+                  value="25"
+                  aria-label="클라우드에 저장된 불필요한 사진 및 파일 용량 슬라이더"
+                />
+                <div class="input-card-foot">
+                  <span>0 GB</span>
+                  <span class="live-subcalc" id="cloudSubcalc">연간 5.00 kg CO₂</span>
+                  <span>500 GB+</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. 실시간 결과 대시보드 -->
+          <div id="dashboard" class="card result-panel" aria-labelledby="dashboard-title" aria-live="polite">
+            <div class="result-top-bar">
+              <div>
+                <span class="panel-kicker">REAL-TIME ANALYTICS</span>
+                <h3 id="dashboard-title">실시간 탄소 배출 결과</h3>
+              </div>
+              <span id="severityBadge" class="severity-badge tier-warn">주의</span>
+            </div>
+
+            <!-- 연간 총 탄소 배출량 큰 숫자 -->
+            <div class="total-emission-box">
+              <span class="emission-caption">연간 예상 총 탄소 배출량</span>
+              <div class="emission-figure">
+                <strong id="totalKgDisplay">43.85</strong>
+                <span class="emission-unit">kg CO₂</span>
+              </div>
+              <p id="severityDescription" class="severity-desc">
+                데이터 다이어트를 시작하면 탄소 발자국을 크게 줄일 수 있는 단계입니다.
+              </p>
+            </div>
+
+            <!-- 소나무 그루 수 시각화 -->
+            <div class="pine-card">
+              <div class="pine-header">
+                <div>
+                  <span class="pine-title">배출량 상쇄에 필요한 소나무</span>
+                  <small>소나무 1그루 연간 6.6kg CO₂ 흡수 기준</small>
+                </div>
+                <div class="pine-count-wrap">
+                  <strong id="pineCountDisplay">6.6</strong>
+                  <span>그루</span>
+                </div>
+              </div>
+              <div id="pineVisualGrid" class="pine-visual-grid" aria-label="필요한 소나무 그루 수 아이콘 시각화"></div>
+            </div>
+
+            <!-- 항목별 배출 비중 막대 -->
+            <div class="breakdown-card">
+              <div class="breakdown-head">
+                <span>항목별 탄소 배출 비중</span>
+                <span id="totalGramsHint" class="grams-hint">총 43,850g CO₂</span>
+              </div>
+              <div class="stacked-bar" role="img" aria-label="영상, 이메일, 클라우드 탄소 배출 비율 막대">
+                <div id="barStream" class="bar-seg seg-stream" style="width: 75%"></div>
+                <div id="barEmail" class="bar-seg seg-email" style="width: 14%"></div>
+                <div id="barCloud" class="bar-seg seg-cloud" style="width: 11%"></div>
+              </div>
+              <ul class="breakdown-legend">
+                <li>
+                  <span class="dot seg-stream"></span>
+                  <span>영상 스트리밍</span>
+                  <strong id="pctStream">74.9%</strong>
+                </li>
+                <li>
+                  <span class="dot seg-email"></span>
+                  <span>방치된 이메일</span>
+                  <strong id="pctEmail">13.7%</strong>
+                </li>
+                <li>
+                  <span class="dot seg-cloud"></span>
+                  <span>클라우드 저장</span>
+                  <strong id="pctCloud">11.4%</strong>
+                </li>
+              </ul>
+            </div>
+
+            <!-- 등급 기준 안내 -->
+            <div class="tier-guide" aria-label="심각도 등급 기준">
+              <span class="tier-chip"><i class="dot-good"></i>양호: 20kg 미만</span>
+              <span class="tier-chip"><i class="dot-warn"></i>주의: 20~50kg 미만</span>
+              <span class="tier-chip"><i class="dot-danger"></i>디지털 탄소 과다: 50kg 이상</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. 1분 디지털 다이어트 실천 체크리스트 -->
+    <section id="checklist" class="checklist-section">
+      <div class="container">
+        <div class="card checklist-shell">
+          <div class="checklist-header">
+            <div>
+              <span class="section-kicker">1-MINUTE DIGITAL DIET</span>
+              <h2>1분 디지털 다이어트 실천 체크리스트</h2>
+              <p class="checklist-subtitle">
+                지금 바로 할 수 있는 작은 행동을 체크해보세요. 체크할 때마다 오늘 줄인 탄소량이 실시간으로 쌓입니다!
+              </p>
+            </div>
+            <button type="button" id="clearChecklistBtn" class="btn-reset btn-reset-sm">체크 초기화</button>
+          </div>
+
+          <!-- 게이지 바 & 축하 메시지 -->
+          <div class="gauge-panel" aria-live="polite">
+            <div class="gauge-top">
+              <div>
+                <span class="gauge-label">내가 오늘 줄인 탄소량</span>
+                <div class="gauge-value-row">
+                  <strong id="savedGramsDisplay">0</strong>
+                  <span class="gauge-unit">g CO₂</span>
+                  <span id="savedPercentBadge" class="saved-pct-badge">0% 달성</span>
+                </div>
+              </div>
+              <div class="gauge-target-note">
+                <span>오늘의 목표: <strong id="maxSavingsLabel">800g</strong></span>
+                <small id="checkedCountLabel">0 / 5 실천 완료</small>
+              </div>
+            </div>
+
+            <div
+              class="gauge-track"
+              role="progressbar"
+              aria-valuemin="0"
+              aria-valuemax="800"
+              aria-valuenow="0"
+              aria-label="내가 오늘 줄인 탄소량 게이지"
+              id="savedGaugeTrack"
+            >
+              <div id="savedGaugeFill" class="gauge-fill" style="width: 0%"></div>
+            </div>
+
+            <div id="congratsBanner" class="congrats-banner is-idle">
+              <span class="congrats-icon" aria-hidden="true">🌱</span>
+              <p id="congratsMessage">
+                아래 실천 항목을 하나씩 클릭해 지구를 위한 첫 1분을 시작해보세요!
+              </p>
+            </div>
+          </div>
+
+          <!-- 5개 실천 체크박스 -->
+          <div class="checklist-grid" id="checklistItems">
+            <label class="diet-item">
+              <input type="checkbox" class="diet-checkbox" data-grams="400" data-label="스팸 메일함 100통 비우기" />
+              <span class="custom-check" aria-hidden="true">
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="4 10 8 14 16 6" />
+                </svg>
+              </span>
+              <span class="diet-content">
+                <span class="diet-title">스팸 메일함 100통 비우기</span>
+                <span class="diet-desc">오래된 광고·스팸 메일만 비워도 서버 저장 전력을 즉시 줄일 수 있어요.</span>
+              </span>
+              <span class="diet-impact">-400g</span>
+            </label>
+
+            <label class="diet-item">
+              <input type="checkbox" class="diet-checkbox" data-grams="18" data-label="유튜브 화질 1080p에서 720p로 낮추기" />
+              <span class="custom-check" aria-hidden="true">
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="4 10 8 14 16 6" />
+                </svg>
+              </span>
+              <span class="diet-content">
+                <span class="diet-title">유튜브 화질 1080p에서 720p로 낮추기</span>
+                <span class="diet-desc">모바일·작은 화면에서는 720p로도 충분해요. (오늘 1시간 시청 기준 18g 절감)</span>
+              </span>
+              <span class="diet-impact">-18g/시간</span>
+            </label>
+
+            <label class="diet-item">
+              <input type="checkbox" class="diet-checkbox" data-grams="200" data-label="중복 스크린샷 1GB 삭제하기" />
+              <span class="custom-check" aria-hidden="true">
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="4 10 8 14 16 6" />
+                </svg>
+              </span>
+              <span class="diet-content">
+                <span class="diet-title">중복 스크린샷 1GB 삭제하기</span>
+                <span class="diet-desc">연사 사진과 임시 캡처 이미지를 지우면 클라우드 동기화 탄소가 사라져요.</span>
+              </span>
+              <span class="diet-impact">-200g</span>
+            </label>
+
+            <label class="diet-item">
+              <input type="checkbox" class="diet-checkbox" data-grams="22" data-label="화면 밝기 20% 낮추기" />
+              <span class="custom-check" aria-hidden="true">
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="4 10 8 14 16 6" />
+                </svg>
+              </span>
+              <span class="diet-content">
+                <span class="diet-title">화면 밝기 20% 낮추기</span>
+                <span class="diet-desc">디스플레이 전력 소비를 줄여 배터리 수명과 지구 온도를 함께 지켜요.</span>
+              </span>
+              <span class="diet-impact">-22g</span>
+            </label>
+
+            <label class="diet-item">
+              <input type="checkbox" class="diet-checkbox" data-grams="160" data-label="불필요한 뉴스레터·구독 메일 40건 수신 거부하기" />
+              <span class="custom-check" aria-hidden="true">
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="4 10 8 14 16 6" />
+                </svg>
+              </span>
+              <span class="diet-content">
+                <span class="diet-title">불필요한 뉴스레터·구독 메일 수신 거부하기</span>
+                <span class="diet-desc">앞으로 쌓일 메일까지 원천 차단하는 가장 똑똑한 디지털 청소예요.</span>
+              </span>
+              <span class="diet-impact">-160g</span>
+            </label>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>디지털 에코 클리너 (Digital Eco Cleaner)</strong>
+        <span>지우기 전에, 지구를 위해 한 번 더 · UN SDGs 목표 13 기후변화 대응 실천 프로젝트</span>
+      </div>
+      <p class="footer-note">
+        * 계산 기준: 영상 스트리밍 36g/시간(연간 365일 환산), 방치 이메일 4g/통, 클라우드 200g/GB·년, 소나무 1그루 흡수량 6.6kg/년
+      </p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
